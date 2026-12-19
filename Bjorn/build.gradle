@@ -1,0 +1,33 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.eldheim.npc'
+version = '1.0.0'
+
+repositories {
+    maven {
+        url = uri('https://maven.hytale.com/release')
+    }
+    mavenCentral()
+}
+
+dependencies {
+    // Временная версия API для изучения и разработки.
+    // Совместимость с сервером 0.5.7 не подтверждена.
+    compileOnly 'com.hypixel.hytale:Server:0.7.7'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+jar {
+    from('manifest.json')
+}

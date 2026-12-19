@@ -1,0 +1,8 @@
+{
+  "Group": "EldNpc",
+  "Name": "Bjorn",
+  "Version": "1.0.0",
+  "Description": "Bjorn NPC plugin for Eldheim",
+  "Main": "npc.plugin.BjornPlugin",
+  "ServerVersion": "*"
+}
