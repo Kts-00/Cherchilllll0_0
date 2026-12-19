@@ -6,7 +6,7 @@ public final class BjornVersion {
 
     // Server
     public static final String GAME = "Hytale";
-    public static final String SERVER_VERSION = "0.5.7";
+    public static final String SERVER_VERSION = "0.7.7";
     public static final String FUTURE_VERSION = "0.7.7";
 
     // Java

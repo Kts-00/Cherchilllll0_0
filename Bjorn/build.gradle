@@ -15,7 +15,7 @@ repositories {
 dependencies {
     // Временная версия API для изучения и разработки.
     // Совместимость с сервером 0.5.7 не подтверждена.
-    compileOnly 'com.hypixel.hytale:Server:0.5.10'
+    compileOnly 'com.hypixel.hytale:Server:0.7.7'
 }
 
 java {

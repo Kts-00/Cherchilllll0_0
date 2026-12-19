@@ -29,6 +29,9 @@ public final class BjornDialogue {
 
     public BjornDialogue() {
         registerDefaults();
+        for (Node node : BjornWeaponDialogues.create()) {
+            addNode(node);
+        }
     }
 
     private void registerDefaults() {
