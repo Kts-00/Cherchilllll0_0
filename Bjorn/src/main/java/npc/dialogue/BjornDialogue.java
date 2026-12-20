@@ -71,10 +71,21 @@ public final class BjornDialogue {
             "b_weapon_offer",
             "Бьёрн",
             "Выбери оружие для тренировки.",
-            List.of(
-                new Choice("Выбрать оружие", "b_select"),
-                new Choice("Пока закончим", "skip_confirm")
-            )
+                List.of(
+    new Choice("Меч", "W01_offer"),
+    new Choice("Одноручный топор", "W02_offer"),
+    new Choice("Дубина", "W04_offer"),
+    new Choice("Булава", "W03_offer"),
+    new Choice("Двуручный меч", "W05_offer"),
+    new Choice("Двуручный топор", "W06_offer"),
+    new Choice("Копьё", "W07_offer"),
+    new Choice("Кинжалы", "R03_offer"),
+    new Choice("Лук", "R01_offer"),
+    new Choice("Арбалет", "R02_offer"),
+    new Choice("Посох", "M01_offer"),
+    new Choice("Щит", "T_SHIELD_offer"),
+    new Choice("Пока закончим", "skip_confirm")
+)
         ));
 
         addNode(new Node(

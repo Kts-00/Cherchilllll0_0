@@ -193,7 +193,7 @@ public final class BjornWeaponDialogues {
             choice("Другое оружие", "b_select")));
 
         nodes.add(node(attempt, "Бьёрн", lesson.basicTask(),
-            choice("Попал", specialOffer),
+            choice("Попал", lesson.specialTask() == null ? done : specialOffer),
             choice("Промахнулся", hint),
             choice("Пока не получается", hint),
             choice("Другое оружие", "b_select")));
