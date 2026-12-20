@@ -31,3 +31,4 @@ tasks.withType(JavaCompile).configureEach {
 jar {
     from('manifest.json')
 }
+tasks.withType(Copy).configureEach { duplicatesStrategy = DuplicatesStrategy.EXCLUDE }

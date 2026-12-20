@@ -1,0 +1,9 @@
+{
+  "Group": "Eldheim",
+  "Name": "EldNpcBjorn",
+  "Version": "1.0.0",
+  "Main": "npc.plugin.BjornPlugin",
+  "ServerVersion": "0.7.7",
+  "Dependencies": {},
+  "IncludesAssetPack": true
+}

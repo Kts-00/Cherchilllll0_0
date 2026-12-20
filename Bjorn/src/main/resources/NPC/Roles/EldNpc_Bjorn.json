@@ -1,0 +1,11 @@
+{
+  "id": "EldNpc_Bjorn",
+  "displayNames": ["Бьёрн"],
+  "maxHealth": 100,
+  "appearance": { "model": "EldNpc_Bjorn" },
+  "collisionRadius": 0.6,
+  "collisionDistance": 0.6,
+  "breathesInAir": true,
+  "breathesInWater": false,
+  "invulnerable": true
+}
